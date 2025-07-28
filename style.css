@@ -1,6 +1,5 @@
    /* General Body Styles */
    body {
-     overflow: hidden;
      visibility: hidden;
      font-family: "Roboto", sans-serif;
      background: linear-gradient(135deg, #1a0029, #000000);
@@ -85,7 +84,7 @@
      left: 1.5rem;
      right: 1.5rem;
      font-family: 'Great Vibes', cursive;
-     font-size: clamp(2rem, 5vw, 3rem);
+     font-size: clamp(1.8rem, 4vw, 2.5rem);
      text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
    }
 
@@ -95,7 +94,7 @@
      color: rgba(255, 255, 255, 0.8);
      top: 1rem;
      left: 1rem;
-     font-size: clamp(1.5rem, 4vw, 2.5rem);
+     font-size: clamp(1rem, 2vw, 1rem);
      font-weight: 700;
    }
 
